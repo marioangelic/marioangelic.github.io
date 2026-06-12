@@ -1,0 +1,9 @@
+[package]
+name = "web-server"
+version = "0.1.0"
+edition = "2021"
+description = "A small multithreaded static-file web server built on the Rust standard library"
+
+[[bin]]
+name = "web-server"
+path = "src/main.rs"
